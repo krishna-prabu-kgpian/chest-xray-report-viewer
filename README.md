@@ -55,8 +55,8 @@ numpy>=1.24.0
 
 ### 1. Clone the Repository
 ```bash
-git clone <repository-url>
-cd radiology-report-analyzer
+git clone https://github.com/krishna-prabu-kgpian/chest-xray-report-viewer.git
+cd chest-xray-report-viewer
 ```
 
 ### 2. Create Virtual Environment (Recommended)
@@ -78,8 +78,8 @@ pip install -r requirements.txt
 
 ### 4. Prepare Data Files
 Ensure you have the required data files in the application directory:
-- **Report data CSV** (e.g., `selected_with_priors.csv`)
-- **Clinical criteria CSV** (`copy_of_clinical_criteria.csv`)
+- **Report data CSV** (e.g., `selected_with_priors.csv`) - *You need to provide this*
+- **Clinical criteria CSV** (e.g., `copy_of_clinical_criteria.csv`) - *You need to provide this*
 
 ## 📁 Data Requirements
 
@@ -177,16 +177,19 @@ Analysis results are automatically saved to CSV files:
 ## 📂 File Structure
 
 ```
-radiology-report-analyzer/
+chest-xray-report-viewer/
 ├── app_new.py                          # Main application file
 ├── requirements.txt                    # Python dependencies
-├── README.md                          # This file
-├── copy_of_clinical_criteria.csv      # Clinical assessment criteria
-├── selected_with_priors.csv           # Sample report pairs data
-└── output files/
-    ├── analysis_results_individual.csv # Individual findings output
-    └── analysis_results_cumulative.csv # Cumulative analysis output
+└── README.md                          # This file
 ```
+
+**Note:** You'll need to provide your own data files:
+- Clinical criteria CSV file (e.g., `copy_of_clinical_criteria.csv`)
+- Report pairs data CSV file (e.g., `selected_with_priors.csv`)
+
+Output files will be generated automatically:
+- `[output_name]_individual.csv` - Individual findings output
+- `[output_name]_cumulative.csv` - Cumulative analysis output
 
 ## 🛠 Troubleshooting
 
@@ -196,7 +199,7 @@ radiology-report-analyzer/
 **Solution:** Ensure your data CSV files are in the same directory as `app_new.py`
 
 #### "Clinical criteria file not found!"
-**Solution:** Create or place `copy_of_clinical_criteria.csv` in the application directory
+**Solution:** Create or place your clinical criteria CSV file (e.g., `copy_of_clinical_criteria.csv`) in the application directory
 
 #### Application won't start
 **Solutions:**
