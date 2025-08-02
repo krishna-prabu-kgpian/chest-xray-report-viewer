@@ -1,0 +1,7 @@
+# Requirements for Radiology Report Analyzer
+# A Streamlit application for analyzing chest X-ray report pairs
+
+# Core dependencies
+streamlit>=1.28.0
+pandas>=2.0.0
+numpy>=1.24.0
